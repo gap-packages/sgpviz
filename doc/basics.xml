@@ -7,7 +7,7 @@ We give some examples of semigroups to be used later. We also describe some basi
 that are not directly available from <Package>GAP</Package>, but are useful
 for the purposes of this package.
     <Section>
-      <Heading>Examples </Heading>These are some examples of semigroups that will be   used through this manual
+      <Heading>Examples </Heading>These are some examples of semigroups that will be   used throughout this manual
       <Example><![CDATA[
 gap> f := FreeMonoid("a","b");
 <free monoid on the generators [ a, b ]>
@@ -154,7 +154,7 @@ gap> PrintArray(res[2]);
         <Func Arg="S" Name="RightCayleyGraphAsAutomaton"></Func>
         <Description>Computes the right Cayley graph of a finite monoid or semigroup <Arg>S</Arg>. It uses the 
 <Package>GAP</Package> 
-buit-in function <Code>CayleyGraphSemigroup</Code> to compute the Cayley Graph 
+built-in function <Code>CayleyGraphSemigroup</Code> to compute the Cayley Graph 
 and returns it as an automaton without initial nor final states.
 (In this automaton state <C>i</C> represents the element <C>Elements(S)[i]</C>.)
  The <Package>Automata</Package> package is used to this effect.

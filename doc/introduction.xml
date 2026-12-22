@@ -5,7 +5,7 @@
       Introduction
     </Heading>
 
-The aim of this package is to turn 
+The aim of this package is to make 
 <Package> GAP </Package> more user-friendly, at least for semigroup theorists.
 It requires the usage of external programs as is the case of 
 <C>graphviz</C> <Cite Key="KoutsofiosNorth:2002"/>, a software for drawing graphs developed at AT 
@@ -22,7 +22,7 @@ It requires the usage of external programs as is the case of
     </Alt>
     T Labs, that can be obtained at
     <URL>https://www.graphviz.org/</URL>.
-It is used not only to draw right Cayley graphs of finite semigroups and Schüzenberger graphs of finite inverse semigroups but also to visualise in the usual way the egg-box picture of a D-classe of a finite semigroup. 
+It is used not only to draw right Cayley graphs of finite semigroups and Schüzenberger graphs of finite inverse semigroups but also to visualise in the usual way the egg-box picture of a D-class of a finite semigroup. 
 
 <Alt Only="LaTeX">
 \ \\
@@ -32,7 +32,7 @@ It is used not only to draw right Cayley graphs of finite semigroups and Schüze
 &lt;br&gt;&lt;br&gt;
 </Alt>
 <B>Important note</B>: The version of <C>graphviz</C> to install must be
-greater or equal to 1.16.
+greater than or equal to 1.16.
 <Alt Only="LaTeX">
 \ \\
 \ \\
