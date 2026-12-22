@@ -74,7 +74,7 @@ Dependencies := rec(
   NeededOtherPackages := [["Automata", ">= 1.14"]],
 ##  NeededOtherPackages := [["semigroups", ">= 3"]],
   SuggestedOtherPackages := [],
-##  ExternalConditions := [["Evince","http://www.gnome.org/projects/evince/"],["Graphviz","https://www.graphviz.org/"]]
+##  ExternalConditions := [["Evince","https://wiki.gnome.org/Apps/Evince"],["Graphviz","https://www.graphviz.org/"]]
                       
 ),
                   

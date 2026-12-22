@@ -82,7 +82,7 @@ Installation
 
 ### Important:
 
-This package needs the package `Automata` (https://www.gap-system.org/~gap/Packages/automata.html).
+This package needs the package `Automata` (https://gap-packages.github.io/automata/).
 
 
 You may have to start GAP with the -l option, for instance,
