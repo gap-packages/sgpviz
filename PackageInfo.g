@@ -70,7 +70,7 @@ PackageDoc := rec(
 ),
                    
 Dependencies := rec(
-  GAP := ">=4.4",
+  GAP := ">=4.10",
   NeededOtherPackages := [["Automata", ">= 1.14"]],
 ##  NeededOtherPackages := [["semigroups", ">= 3"]],
   SuggestedOtherPackages := [],
