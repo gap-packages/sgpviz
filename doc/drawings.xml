@@ -65,7 +65,7 @@ This is the image produced by the last command in the previous example:
       <ManSection>
         <Func Arg="arg" Name="DotForDrawingDClassOfElement" />
         <Description>
-	  This function computes the dot code that can be used to produce a drawing for the D-class of an element of a semigroup. This can be done by using the function <Ref Func="DrawDClassOfElement" /> (if the system is properly configured) or by the user in some independent way. The arguments and options are the same than those of  <Ref Func="DrawDClassOfElement" />.
+	  This function computes the dot code that can be used to produce a drawing for the D-class of an element of a semigroup. This can be done by using the function <Ref Func="DrawDClassOfElement" /> (if the system is properly configured) or by the user in some independent way. The arguments and options are the same as those of  <Ref Func="DrawDClassOfElement" />.
         </Description>
       </ManSection>
       <Example><![CDATA[

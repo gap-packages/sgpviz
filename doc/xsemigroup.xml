@@ -35,7 +35,7 @@ It opens a window like the following:
 <C> Var </C> is the &GAP; name of the automaton, <C> States </C> is the
 number of states, <C> Alphabet </C> represents the alphabet and may be given
 through a positive integer (in this case the alphabet is understood to be <C>
-a,b,c,... </C>) or through a string whose symbols, in order, being the letters
+a,b,c,... </C>) or through a string whose symbols, in order, are the letters
 of the alphabet. The numbers corresponding to the initial 
 and accepting states are placed in the respective boxes. The automaton may be
 specified to be deterministic, non deterministic or with epsilon
@@ -87,7 +87,7 @@ displayed in a new window.
     <Alt Only="HTML">
       &#60;br&#62;&#60;center&#62;&#60;img src=&#34;images/ndAutImage.png&#34;&#62;&#60;/center&#62;&#60;br&#62;
     </Alt>
-An automaton with epsilon transitions may be given as follows shown in the
+An automaton with epsilon transitions may be given as shown in the
 following picture. The last letter of the alphabet is always considered to be
 the <M> \epsilon</M>. In the images it is represented by @.
     <Alt Only="LaTeX">
@@ -132,7 +132,7 @@ It opens a window like the following:
     <Heading> Finite semigroups </Heading>
 The most common ways to give a semigroup to are through generators and
 relations, a set of (partial) transformations as generating set and as
-syntatic semigroups of automata or rational languages. 
+syntactic semigroups of automata or rational languages. 
       <ManSection>
         <Func Arg="[S]" Name="XSemigroup" />
         <Description>
@@ -172,7 +172,7 @@ In the window opened by <C>XSemigroup</C>, by pressing the button
       &#60;br&#62;&#60;center&#62;&#60;img src=&#34;images/xb211.png&#34;&#62;&#60;/center&#62;&#60;br&#62;
     </Alt>
 <C> GAP variable </C> is the &GAP; name of the semigroup. One has then to specify the
-number of generators, the number of relations (which does not to be exact)
+number of generators, the number of relations (which does not need to be exact)
 and whether one wants to produce a monoid or a semigroup.
 Pressing the <B>Proceed</B> button one gets:
     <Alt Only="LaTeX">
